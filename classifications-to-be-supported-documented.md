@@ -12,3 +12,13 @@
 * Nace Rev 2 (two digits)
 
 TODO: document sources
+
+Possible data structure:
+
+| scheme_id | value | label |
+| --- | --- | --- |
+| KldB2010 | 12345 | Berufblub |
+| KldB2010 | 12346 | Berufbla |
+| EGP | 1 | Klasse I |
+| EGP | 2 | Klasse II |
+
