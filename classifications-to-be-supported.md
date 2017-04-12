@@ -13,7 +13,7 @@
 
 TODO: document sources
 
-Possible data structure:
+Possible data structure for documentations:
 
 | scheme_id | value | label |
 | --- | --- | --- |
@@ -22,3 +22,10 @@ Possible data structure:
 | EGP | 1 | Klasse I |
 | EGP | 2 | Klasse II |
 
+Possible data structure for crosswalk operations:
+
+| input_scheme_id | input_value | output_schme_id | output_value | prob |
+| --- | --- | --- | --- | --- |
+| KldB2010 | 12345 | EGP | 1 | 1 |
+| KldB2010 | 12346 | EGP | 1 | 0,5 |
+| KldB2010 | 12346 | EGP | 2 | 0,5 |
