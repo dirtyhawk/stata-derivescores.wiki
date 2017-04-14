@@ -4,7 +4,7 @@ Possible syntax:
   * `classify <class>`: gives information on source of classification and available crosswalks (numbered)
   * `classify <class> to <class>`: gives information on source of crosswalk
   * `classify <class> with <class>`: compares two available classifications
-  * <class> is an ID (integer) or standard name of classification, like "ISCO08"
+  * `<class>` is an ID (integer) or standard name of classification, like "ISCO08"
 * with variable(s)
   * `classify <var>`: tries to guess what classification is used
   * `classify <var>, from(<class>) to (<class>) newvar(varname) keepother dropother`
