@@ -14,9 +14,16 @@
 * Nace Rev 1.1 (2002, two digits), [eurostat/RAMON](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=NACE_1_1&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC)
 * Nace Rev 2 (2008, two digits), [eurostat/RAMON](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=NACE_REV2&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC)
 
-TODO: document sources
+Possible data structures for sources:
 
-Possible data structure for documentations:
+| scheme_id | label | cross | Text | URL(s) Overview | URL Used Table |
+| --- | --- | --- | --- | --- | --- |
+| KldB2010 | Klassifikation der Berufe 2010 | | Prosa | arbeitsagentur.de/destatis.de | |
+| ISCO88-ILO | International blub | | Prosa | ILO | |
+| ISCO88-Ganze | International Ganzeboom | SIOPS | SPSS-Script bla bla | ganzeboom.nl... |
+
+
+Possible data structure for classifications:
 
 | scheme_id | value | label |
 | --- | --- | --- |
