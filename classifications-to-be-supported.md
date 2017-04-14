@@ -14,7 +14,7 @@
 * Nace Rev 1.1 (2002, two digits), [eurostat/RAMON](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=NACE_1_1&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC)
 * Nace Rev 2 (2008, two digits), [eurostat/RAMON](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=NACE_REV2&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC)
 
-Possible data structures for sources:
+Possible data structures for sources, try to use terms from [XKOS](http://www.ddialliance.org/Specification/XKOS/1.0/OWL/xkos.html):
 
 | scheme_id | label | cross | Text | URL(s) Overview | URL Used Table |
 | --- | --- | --- | --- | --- | --- |
