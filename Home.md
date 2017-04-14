@@ -7,4 +7,4 @@ Brainstorming:
 - [[labeling|labeling-issues]]
 - [[auto-detection|automated-detections]]
 - [[comparison]]
-- [[syntax]]
+- [[syntax-specification]]
