@@ -1,9 +1,9 @@
 * ISCO68
-* ISCO88 (ILO, COM, Ganzeboom)
+* ISCO88 (ILO, [COM](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=ISCO_88_CO&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC), Ganzeboom)
 * ISCO08
 * KldB88
-* KldB92
-* KldB2010
+* KldB92, [destatis/Klassifikationsserver](https://www.klassifikationsserver.de/klassService/index.jsp?variant=kldb1992)
+* KldB2010, [arbeitsagentur.de/KldB2010](https://statistik.arbeitsagentur.de/Navigation/Statistik/Grundlagen/Klassifikation-der-Berufe/KldB2010/KldB2010-Nav.html)
 * DKZ
 * WZ2003 (two digits)
 * WZ2008 (two digits)
