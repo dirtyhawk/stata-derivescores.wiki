@@ -1,15 +1,18 @@
 * ISCO68
-* ISCO88 (ILO, [COM](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=ISCO_88_CO&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC), Ganzeboom)
-* ISCO08
-* KldB88
+* ISCO88
+  * ILO [eurostat/RAMON](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=ISCO_88&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC)
+  * COM [eurostat/RAMON](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=ISCO_88_CO&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC), Ganzeboom)
+* ISCO08, [ILO](http://www.ilo.org/public/english/bureau/stat/isco/isco08/index.htm)
+* KldB1975 [arbeitsagentur.de](https://statistik.arbeitsagentur.de/Navigation/Statistik/Grundlagen/Klassifikation-der-Berufe/KldB1975-1992/KldB1975-1992-Nav.html)
+* KldB88, [arbeitsagentur.de](https://statistik.arbeitsagentur.de/Navigation/Statistik/Grundlagen/Klassifikation-der-Berufe/KldB1975-1992/KldB1975-1992-Nav.html)
 * KldB92, [destatis/Klassifikationsserver](https://www.klassifikationsserver.de/klassService/index.jsp?variant=kldb1992)
 * KldB2010, [arbeitsagentur.de/KldB2010](https://statistik.arbeitsagentur.de/Navigation/Statistik/Grundlagen/Klassifikation-der-Berufe/KldB2010/KldB2010-Nav.html)
 * DKZ
-* WZ2003 (two digits)
-* WZ2008 (two digits)
-* Nace Rev 1 (two digits)
-* Nace Rev 1.1 (two digits)
-* Nace Rev 2 (two digits)
+* WZ2003 (two digits), [destatis/Klassifikationsserver](https://www.klassifikationsserver.de/klassService/jsp/common/url.jsf?variant=wz2003)
+* WZ2008 (two digits), [destatis/Klassifikationsserver](https://www.klassifikationsserver.de/klassService/index.jsp?variant=wz2008)
+* Nace Rev 1 (1990, two digits), [eurostat/RAMON](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=NACE_REV1&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC)
+* Nace Rev 1.1 (2002, two digits), [eurostat/RAMON](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=NACE_1_1&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC)
+* Nace Rev 2 (2008, two digits), [eurostat/RAMON](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_CLS_DLD&StrNom=NACE_REV2&StrLanguageCode=EN&StrLayoutCode=HIERARCHIC)
 
 TODO: document sources
 
