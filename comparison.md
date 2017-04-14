@@ -1,0 +1,1 @@
+A comparison beetween the internally used (flavors of the) classifications could be generated auomatically by using the crosswalks.
