@@ -6,3 +6,4 @@ Brainstorming:
 - [[crosswalks|issues-in-enabling-crosswalks-between-classifications]]
 - [[labeling|labeling-issues]]
 - [[auto-detection|automated-detections]]
+- [[comparison]]
