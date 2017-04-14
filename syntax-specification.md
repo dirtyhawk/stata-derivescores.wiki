@@ -8,4 +8,5 @@ Possible syntax:
   * option `replace` opens dataset with classification or crosswalk (`classify to`)
 * with variable(s)
   * `classify <var>`: tries to guess what classification is used
+  * `classify <var>, fits(<class>`: gives information on fit of variable to classification
   * `classify <var>, from(<class>) to (<class>) newvar(varname) keepother dropother`
