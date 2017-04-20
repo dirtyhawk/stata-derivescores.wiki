@@ -16,17 +16,18 @@
 
 Possible data structures for sources, try to use terms from [XKOS](http://www.ddialliance.org/Specification/XKOS/1.0/OWL/xkos.html):
 
-| scheme_id | label | cross | Text | URL(s) Overview | URL Used Table |
-| --- | --- | --- | --- | --- | --- |
-| KldB2010 | Klassifikation der Berufe 2010 | | Prosa | arbeitsagentur.de/destatis.de | |
-| ISCO88-ILO | International blub | | Prosa | ILO | |
-| ISCO88-Ganze | International Ganzeboom | SIOPS | SPSS-Script bla bla | ganzeboom.nl... |
-
+| scheme_id | label | cross | Text | URL(s) Overview | URL Used Table | commit-comment | validfrom |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| KldB2010 | Klassifikation der Berufe 2010 | | Prosa | arbeitsagentur.de/destatis.de | | erste Version | 2017-03-01 |
+| KldB2010 | Klassifikation der Berufe 2010 | | Prosa | arbeitsagentur.de/destatis.de | | fehlende Einträge ergänzt | 2017-04-20 |
+| ISCO88-ILO | International blub | | Prosa | ILO | | | |
+| ISCO88-Ganze | International Ganzeboom | SIOPS | SPSS-Script bla bla | ganzeboom.nl... | | |
 
 Possible data structure for classifications:
 
 | scheme_id | value | label |
 | --- | --- | --- |
+| KldB2010 | 12435 | Berufblub |
 | KldB2010 | 12345 | Berufblub |
 | KldB2010 | 12346 | Berufbla |
 | EGP | 1 | Klasse I |
