@@ -28,7 +28,7 @@ Possible data structure for classifications:
 
 versioning by duplication:
 
-| scheme_id | value | label | validfrom |
+| scheme_id | concept | label | validfrom |
 | --- | --- | --- | --- |
 | KldB2010 | 12435 | Berufblub | 2017-03-01
 | KldB2010 | 12345 | Berufblub | 2017-03-01
@@ -41,7 +41,7 @@ versioning by duplication:
 
 versioning by instroducing/deprecation:
 
-| scheme_id | value | label | deprecated | introduced
+| scheme_id | concept | label | deprecated | introduced
 | --- | --- | --- | --- | --- |
 | KldB2010 | 12435 | Berufblub | . | 2017-03-01
 | KldB2010 | 12345 | Berufblub | . | 2017-03-01
@@ -52,7 +52,7 @@ versioning by instroducing/deprecation:
 
 Possible data structure for crosswalk operations:
 
-| input_scheme_id | input_value | output_schme_id | output_value | prob |
+| input_scheme_id | input_concept | output_schme_id | output_concept | prob |
 | --- | --- | --- | --- | --- |
 | KldB2010 | 12345 | EGP | 1 | 1 |
 | KldB2010 | 12346 | EGP | 1 | 0,5 |
