@@ -1,0 +1,1 @@
+Every classification and crosswalk has to be registered in a table called ConceptSchemes_Correspondences 
