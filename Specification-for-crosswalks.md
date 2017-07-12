@@ -12,4 +12,4 @@ Only prob is numeric. The other columns contain strings and have to be enclosed 
 
 The name of the file has to be sourceConceptScheme+double underscore+targetConceptScheme, the file name extension has to be "csv".
 
-The file has to comply also some technical specifications.
+The file has to comply also to [[Specification for all tables]]
