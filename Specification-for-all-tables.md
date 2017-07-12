@@ -1,5 +1,6 @@
 Tables for classification, crosswalks and the overview share the same csv format:
 - encoding: UTF-8
+- one record per line
 - separator: , (comma)
 - all text cells have quotes (even if they do not contain a comma)
 - not yet decided: how to escape quotes within text
