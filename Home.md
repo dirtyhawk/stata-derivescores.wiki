@@ -1,5 +1,6 @@
 Welcome to the stata-derivevars wiki!
 - How to contribute classifications and crosswalks.
+  - [[Specification for all tables]]
   - [[Specification for classifications]]
   - [[Specifcation for crosswalk]]
   - [[How to register classifications and or crosswalks]]
