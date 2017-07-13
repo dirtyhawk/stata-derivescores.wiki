@@ -1,5 +1,5 @@
 Each classification and crosswalk has to be registered in a table called ConceptSchemes_Correspondences.csv. The table consists of the following columns:
-- ConceptScheme: The identificator of the classification as described in [[Specification for classificaions]]. If a crosswalk should be registered by this row, this is the identificator of the source classification.
+- ConceptScheme: The identificator of the classification as described in [[Specification for classifications]]. If a crosswalk should be registered by this row, this is the identificator of the source classification.
 - prefLabel: The label for this ConceptScheme. (Empty if a crosswalk is registered by this row.)
 - Correspondence: If a crosswalk should be registered by this row, this is the identificator of the target classification.
 - coreContentNote: Description of the classification or the crosswalk. 
