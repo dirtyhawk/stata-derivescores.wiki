@@ -1,14 +1,15 @@
-There are 6 columns:
+A crosswalk is always unidirectional from a source classification to a target classification. There are 6 columns:
 - sourceConceptScheme: The identificator of the source classification as defined in the corresponding classification (column ConceptScheme).
 - sourceConcept: The identificator of the source category as defined in the corresponding classification (column Concept).
 - targetConceptScheme: The identificator of the target classification as defined in the corresponding classification (column ConceptScheme).
 - targetConcept: The identificator of the source category as defined in the corresponding classification (column Concept).
 - prob: If there is an 1:1 or m:1 relation the probability (numeric) should be one. If one source category is related to multiple target categories the sum of the entries in prob of the related rows should be one. Per default the row with maximum prob is used.
 - comment: A free text for any desired information of this relation.
+- aux1 ... auxn: auxiliary variables
 
 Try to include a row for each source category even it has no corresponding target category. Then leave the cells targetConceptScheme, targetConcept and prob empty. Use comment in order to make this property of the crosswalk explicit.
 
-Only prob is numeric. The other columns contain strings and have to be enclosed by quotes.
+Only prob and the auxillary variables are numeric. The other columns contain strings and have to be enclosed by quotes.
 
 The name of the file has to be sourceConceptScheme+double underscore+targetConceptScheme, the file name extension has to be "csv".
 
