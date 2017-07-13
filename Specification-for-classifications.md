@@ -10,4 +10,6 @@ Only sortorder and prefValue are numeric. The other columns contain strings and 
 
 The name of the file has to be the content of ConceptScheme, the file name extension has to be "csv".
 
+The file has to comply also to [[Specification for all tables]].
+
 The names of the columns are inspired by [XKOS](http://www.ddialliance.org/Specification/RDF/XKOS).
