@@ -5,7 +5,7 @@ A crosswalk is always unidirectional from a source classification to a target cl
 - targetConcept: The identificator of the source category as defined in the corresponding classification (column Concept).
 - prob: If there is an 1:1 or m:1 relation the probability (numeric) should be one. If one source category is related to multiple target categories the sum of the entries in prob of the related rows should be one. Per default the row with maximum prob is used.
 - comment: A free text for any desired information of this relation.
-- aux1 ... auxn: auxiliary variables
+- aux1 ... auxn: one or more auxiliary variables, e.g. information on selfemployment and number of employees in https://github.com/dirtyhawk/stata-derivescores/blob/master/tables/ISCO-88_Ganzeboom--EGP_Ganzeboom.csv
 
 Try to include a row for each source category even it has no corresponding target category. Then leave the cells targetConceptScheme, targetConcept and prob empty. Use comment in order to make this property of the crosswalk explicit.
 
