@@ -11,6 +11,8 @@ Try to include a row for each source category even it has no corresponding targe
 
 Only prob and the auxillary variables are numeric. The other columns contain strings and have to be enclosed by quotes.
 
+Variables sourceConceptScheme, sourceConcept, targetConceptScheme and targetConcept **must** be the first 4 columns in the table; the order of all other variables (auxiliary variables, prob, comment) is arbitrary.
+
 The name of the file has to be sourceConceptScheme+double underscore+targetConceptScheme, the file name extension has to be "csv".
 
 The file has to comply also to [[Specification for all tables]].
