@@ -8,6 +8,8 @@ There are 6 columns:
 
 Only sortorder and prefValue are numeric. The other columns contain strings and have to be enclosed by quotes.
 
+Variables ConceptScheme, labelStyle, Concept and prefLabel **must** be the first 4 columns in the table; the order of all other variables (sortorder, prefValue) is arbitrary.
+
 The name of the file has to be the content of ConceptScheme, the file name extension has to be "csv".
 
 The file has to comply also to [[Specification for all tables]].
