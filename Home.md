@@ -1,4 +1,4 @@
-Welcome to the stata-derivevars wiki!
+Welcome to the stata-derivescores wiki!
 - How to contribute classifications and crosswalks.
   - [[Specification for classifications]]
   - [[Specification for crosswalks]]
