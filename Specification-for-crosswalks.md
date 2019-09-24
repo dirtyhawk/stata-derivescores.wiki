@@ -16,3 +16,5 @@ Variables sourceConceptScheme, sourceConcept, targetConceptScheme and targetConc
 The name of the file has to be sourceConceptScheme+double underscore+targetConceptScheme, the file name extension has to be "csv".
 
 The file has to comply also to [[Specification for all tables]].
+
+The csv files for crosswalks can be imported to Stata with `import delimited <file>, encoding(utf8) stringcols(1 2 3 4 6) numericcols(5) case(preserve) clear`.
