@@ -14,4 +14,6 @@ The name of the file has to be the content of ConceptScheme, the file name exten
 
 The file has to comply also to [[Specification for all tables]].
 
+The csv files for classifications can be imported to Stata with `import delimited <file>, encoding(utf8) stringcols(1 2 3 4) numericcols(5 6) case(preserve) clear`.
+
 The names of the columns are inspired by [XKOS](http://www.ddialliance.org/Specification/RDF/XKOS).
